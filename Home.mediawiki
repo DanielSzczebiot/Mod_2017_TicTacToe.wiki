@@ -1,6 +1,12 @@
 Welcome to the Mod_2017_TicTacToe wiki!
 
 Wichtige Infos gesammelt(Ungeordnet)
+
+Eigentschaften:
+  # Netzwerkfunktionalität
+  # vill. AI
+  # Kommandozeile oder GUI
+
 3x3 Feld
 
 Regeln
