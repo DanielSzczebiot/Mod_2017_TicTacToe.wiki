@@ -1,0 +1,17 @@
+Welcome to the Mod_2017_TicTacToe wiki!
+
+Wichtige Infos gesammelt(Ungeordnet)
+3x3 Feld
+
+Regeln
+# Sieger 2P
+# Draw 0P
+# loser -1P
+
+3 in einer Reihe (Horizontal, vertikal u. Diagonal)
+
+1. Runde wirde der Player Random ausgewählt
+
+Danach in Wechsel falls mehrere Runden gespielt wird
+
+
