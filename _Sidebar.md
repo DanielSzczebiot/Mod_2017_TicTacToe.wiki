@@ -1,4 +1,4 @@
-# UseCases
-## Register User
-## Play game
-## View Ranking
+### UseCases
+ Register User
+ Play game
+ View Ranking
