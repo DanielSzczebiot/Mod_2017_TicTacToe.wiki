@@ -1,5 +1,3 @@
-#  Register User
-
 ## Akteure
 *  NewUser
 *  "Service" Authentication
