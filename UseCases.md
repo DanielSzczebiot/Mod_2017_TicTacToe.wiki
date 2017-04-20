@@ -17,4 +17,14 @@
 7. Bei true werden dem NewUser die neuen Zugangsdaten übergeben und er wird nun zum RegistredUser
 8. Bei false wird der NewUser über seine ablehnung Informiert
 
-## Ausnahmen
+## Ausnahmen/Fehler
+* Formular nicht korrekt ausgefühlt = Ablehnung
+* Authentication nicht erreichbar
+
+## Offene Fragen 
+Wie soll bei nicht erreichen von Authentication gehandelt werden
+1. Warten und nochmal probieren
+2. Meldung zum NewUser übermitteln mit nachrich das dieser es später nochmal versuchen soll
+3. Garnichts
+
+
